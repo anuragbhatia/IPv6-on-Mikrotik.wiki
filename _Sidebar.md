@@ -5,12 +5,14 @@
   - **IPAM**
      - [Point to point links](Point-to-point-links)
      - [Router IDs](Router-IDs)
-     - [BGP Prefix Table](BGP-ASN-&-Origin-Prefix)
      - [Out of band management](Out-of-band-management)
+  - BGP
+     - [ASN & Origin Prefix](BGP-ASN-&-Origin-Prefix)
+     - [BGP Communities](bgp-communities)
   - Router Connectivity design
      - [Provider Router](Provider-Router)
      - [Customer Router](Customer-Router)
-     - [Connectivity to radius](Connectivity-to-radius)
+  - [Radius Configuration](radius-configuration)
 
 
   <br>
