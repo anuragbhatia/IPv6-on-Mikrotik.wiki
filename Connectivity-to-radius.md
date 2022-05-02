@@ -1,0 +1,3 @@
+Connectivity to radius is provided via the default lab management link and can be simply used without any extra configuration in the link setup. Each provider router (R1 to R30) directly connects to radius via it's management (ether2) link. 
+
+IP for the radius server is: 2404:9d00:d::200 as defined in the [Out of band management section](https://github.com/anuragbhatia/INNOG-IPv6-Mikrotik-workshop/wiki/Out-of-band-management)
