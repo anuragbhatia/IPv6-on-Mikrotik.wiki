@@ -11,5 +11,5 @@
 | 6 | BGP filter theory | Mr Srinath | [Here](https://docs.google.com/presentation/d/1twoBmR2eallrgAKzzx97gHlj2BSGF9TC/edit?usp=sharing&ouid=116822416368811710839&rtpof=true&sd=true)  |
 | 7 | Lab 3: BGP filter setup | Rahul | [Here](https://docs.google.com/presentation/d/1lr6cnRa4k85suKxSrdVxMJ5AZ_gIe_ZupWxvK6D__5w/edit?usp=sharing) |
 | 8 | Lab 4: Radius + PPPoE setup on IPv6 + PPPoE client setup | Vijay |  |
-| 9 | Demo with public address space with desktop client | Anurag |  |
+| 9 | Demo with public address space with desktop client | Anurag |  Live demo, no slides |
 
